@@ -189,6 +189,29 @@ dialog p:not(:empty),.player .playOptions{background:#e1edf9;color:#27394b;borde
 .piece[aria-current] img,.piece:hover img,.piece:focus-visible img{outline:2px solid #298aff}
 #caption{font:600 13px var(--lucida);color:#182839;text-shadow:0 1px white}
 @media(max-width:740px){header{margin:0 0 7px;border-radius:9px 9px 0 0}dialog{padding:0 7px 10px}dialog>.bar{margin:0 -7px;justify-content:flex-end}.lights{left:4px}#title{max-width:calc(100% - 80px);font-size:13px}.deckTop{gap:7px;margin:9px 4px 12px}.mode button,#filter{padding:7px 8px;font-size:12px}#feature h2{max-width:100%;font-size:23px}#feature:after{background:linear-gradient(transparent 5%,#032056f5 92%)}.rail .piece{font-size:13px}.shelfHead{font-size:14px}.arrows button{height:30px}}
+#auren{display:block;padding:12px;background:linear-gradient(135deg,#fff,#dbe5f4);font:14px/1.5 var(--lucida)}
+#auren .auIntro,#auren .auLinks{display:flex;align-items:center;gap:22px;padding:6px 8px 13px}
+.auIntro>div{flex:0 0 32%}
+#auren h2{font:600 55px/.99 Arial;letter-spacing:-.085em;color:#111823;margin:3px 0}
+.auIntro p{max-width:620px}
+.auBook{border:1px solid #79879a;border-radius:10px;overflow:hidden;box-shadow:0 1px 0 white,0 3px 9px #13234d22;background:#f9fbff}
+.auTop{display:flex;gap:7px;align-items:center;padding:5px 12px;background:var(--silver);text-shadow:0 1px white;border-bottom:1px solid #929baa}
+#auCount{margin-left:auto;font:600 12px monospace;padding-right:6px}
+.auTop button,#auSong{background:var(--glass);border:1px solid #7d8fa8;border-radius:20px;box-shadow:inset 0 1px white,0 1px 2px #21355e33;padding:0 13px;font:bold 23px/26px Arial}
+.auTop button:hover,#auSong{background:var(--aqua)}
+.auSpread{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(270px,1fr);gap:23px;align-items:center;padding:14px}
+#auZoom{display:block;position:relative;border-radius:5px;overflow:hidden;background:#0c1521;cursor:zoom-in;box-shadow:0 0 0 1px #66748b;touch-action:pan-y pinch-zoom}
+#auZoom span{position:absolute;bottom:9px;right:9px;background:#0009;color:white;border-radius:50%;width:28px;text-align:center;line-height:28px}
+#auImage{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+#auThumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-top:10px}
+#auThumbs button{border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px #8291a3}
+#auThumbs img{width:100%;aspect-ratio:1.55;display:block;object-fit:cover}
+#auThumbs button[aria-pressed=true],#auThumbs button:hover{outline:2px solid #0978ee;outline-offset:1px}
+.auText{padding-right:10px}.auText small{color:#175aa8;font:bold 13px var(--lucida)}
+.auText h3{font:700 clamp(23px,2.45vw,32px)/1.05 Arial;letter-spacing:-.045em;margin:9px 0 12px;text-wrap:balance}
+#auSong{display:inline-block;margin-top:16px;color:#052347;font:bold 13px/1.3 var(--lucida);padding:7px 14px;text-shadow:0 1px #ffffffaa}
+#auren .auLinks{padding:14px 5px 2px;gap:12px;flex-wrap:wrap}#auren .actions{margin:0}
+@media(max-width:740px){#auren{padding:6px}#auren .auIntro{display:block}#auren h2{font-size:42px;margin-bottom:9px}.auSpread{grid-template-columns:1fr;gap:15px;padding:10px}.auText{padding:3px}.auTop{padding:5px 7px}.auTop button{line-height:31px}#auThumbs img{min-height:34px}.auText h3{margin:5px 0 9px}.auLinks .actions a{font-size:12px;padding:7px 9px}}
 </style><header id="inicio"><a class="logo" href="#inicio">esteban<b>cerón</b></a></header>
 <nav><a href="#inicio"><img alt="" src="home.svg">Inicio</a><a href="#trabajos"><img alt="" src="work.svg">Proyectos</a><a href="#perfil"><img alt="" src="me.svg">Sobre mí</a><a href="#contacto"><img alt="" src="mail.svg">Contacto</a><time aria-label="Hora en Aguascalientes"></time></nav>
 <main><div id="landing"><section class="hero"><svg viewBox="0 0 1000 270" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#fff" opacity=".21"/></pattern></defs><rect width="100%" height="100%" fill="url(#dots)"/><g stroke="white" stroke-opacity=".2" fill="none"><path d="M-10 235 Q 470 380 675 130 T 1100 45"/><path d="M-10 238 Q 470 374 675 136 T 1100 52"/><path d="M-10 241 Q 470 368 675 142 T 1100 59"/><path d="M-10 244 Q 470 362 675 148 T 1100 66"/><path d="M-10 247 Q 470 356 675 154 T 1100 73"/><path d="M-10 250 Q 470 350 675 160 T 1100 80"/><path d="M-10 253 Q 470 344 675 166 T 1100 87"/><path d="M-10 256 Q 470 338 675 172 T 1100 94"/><path d="M-10 259 Q 470 332 675 178 T 1100 101"/><path d="M-10 262 Q 470 326 675 184 T 1100 108"/><path d="M-10 265 Q 470 320 675 190 T 1100 115"/><path d="M-10 268 Q 470 314 675 196 T 1100 122"/><path d="M-10 271 Q 470 308 675 202 T 1100 129"/><path d="M-10 274 Q 470 302 675 208 T 1100 136"/><path d="M-10 277 Q 470 296 675 214 T 1100 143"/><path d="M-10 280 Q 470 290 675 220 T 1100 150"/><path d="M-10 283 Q 470 284 675 226 T 1100 157"/><path d="M-10 286 Q 470 278 675 232 T 1100 164"/><path d="M-10 289 Q 470 272 675 238 T 1100 171"/><path d="M-10 292 Q 470 266 675 244 T 1100 178"/><path d="M-10 295 Q 470 260 675 250 T 1100 185"/><path d="M-10 298 Q 470 254 675 256 T 1100 192"/></g></svg>
@@ -259,7 +282,7 @@ const entries=[
 ['chinampa','Viveros Chinampa','Redes sociales y Meta Ads',['flor.jpg','chinampa.jpg'],'En el vivero, las preguntas de los clientes me daban ideas para los videos. ¿Cómo cuidar una planta al llegar a casa? Grabé consejos para quienes compraban su primera planta.|También preparé publicaciones por especie y gestioné campañas de temporada en Meta Ads.'],
 ['towate','Towate','Fotografía gastronómica y Reels',['mesa.jpg','towate.jpg'],'Para contar cómo se vive un brunch en Towate, alterné dos puntos de vista. En los planos cerrados se ven los detalles de cada bebida y platillo. Desde arriba, la mesa completa da una idea de lo que puedes compartir.'],
 ['archivo','Archivo 2000','Identidad visual y empaque',['archivo0.jpg'],'Para mi bazar de electrónica retro tomé como referencia los equipos de audio de principios de los 2000. Elegí el azul para identificar la marca y sellos de distintos colores para distinguir las categorías.|Usé herramientas de IA para visualizar cómo se vería la identidad en cajas y etiquetas.'],
-['auren','Auren','Diseño y video musical',['auren-banner.webp'],'En mi banda de rock alternativo trabajo en la producción musical, el diseño de portadas, la edición de video y las campañas en Meta Ads.|Cada sencillo tiene un motivo que se repite en distintas piezas. En SISISI es una manzana, en Andrea es una habitación en el campo y en Espiral es la tipografía que gira.'],
+['auren','auren','Identidad visual y música',['auren-banner.webp'],'En mi banda de rock alternativo trabajo en la producción musical, el diseño de portadas, la edición de video y las campañas en Meta Ads. Para el álbum <em>ningún reloj cuenta esto</em>, seguimos a Andrea mientras aprende a soltar una relación y vuelve a encontrar motivos para sonreír.'],
 ['lago','Llantas D’Lago','Propuesta de campaña',['idea.png'],'¿Qué necesita saber alguien antes de pedir una cotización? Diseñé un carrusel que explica cómo encontrar la medida de la llanta y enviarla por mensaje.|Es una propuesta conceptual. Para evaluarla, compararía el costo por cotización del carrusel con el de un Reel.']]
 const lists={...songs,chinampa:[['chinampa','chinampa.jpg','Manual de un pulgar verde'],['','flor.jpg','Orquídeas a media luz'],['','chinampa.jpg','Bambú en primer plano']],towate:[['towate','towate.jpg','Brunch en catorce segundos'],['','mesa.jpg','El mapa del desayuno'],['','towate.jpg','Un brindis antes del café']],archivo:[['','archivo0.jpg','El pasado llega en caja'],['','archivo1.jpg','Azul de fábrica'],['','archivo2.jpg','Cada década tiene su sello']],lago:[['','idea.png','La medida que te falta']]}
 const names={sisisi:'SISISI',andrea:'Andrea',espiral:'Espiral',mix:'Selección de videos'}
@@ -284,22 +307,77 @@ function clock(){
 }
 clock()
 setInterval(clock,1000)
+const visualStory=[
+ ['Naturaleza distorsionada','andrea-horizonte.webp','Andrea de espaldas sobre una cama en medio del campo','Andrea','Una habitación sin paredes. En el campo, Andrea tiene todo el espacio para moverse, pero sigue de pie sobre su cama. En otras piezas, los mensajes y los nombres de archivo se cuelan en el paisaje. Así contamos cómo se siente una ruptura cuando seguimos conectados.'],
+ ['La manzana','si-manzana-cielo.webp','Una mano sostiene una manzana roja contra el cielo','SISISI','Andrea sostiene una manzana en la palma de la mano. Queríamos que el amor tuviera ese peso y esa fragilidad. La misma mano que puede guardar algo tan querido también puede aprender a soltarlo.'],
+ ['El caballo','si-preview-15.webp','Un caballo blanco entre pétalos recortados y nubes','SISISI','En el centro de la flor, entre las nubes, aparece un caballo blanco al galope. Es la fuerza que necesita Andrea para seguir adelante y aceptar que algo terminó sin guardar rencor.'],
+ ['El corazón sonriente','si-vans.webp','Un corazón rojo sonríe junto a unos tenis bajo la luz roja','SISISI','Al corazón rojo de textura aterciopelada le bastan dos ojos negros y una sonrisa. Acompaña a Andrea incluso en los momentos difíciles. Nos gustaba la idea de que pudiera volver a sonreír mientras todavía estaba sanando.'],
+ ['Blanco, negro y ruido','preview2.webp','Silueta blanca con letras negras sobre un retrato de Andrea en azul','Espiral','El blanco y el negro son la base de la identidad de auren. En Espiral, la silueta blanca deja que las palabras ocupen la cabeza de Andrea. Alrededor, el azul frío distingue la canción y refuerza la sensación de estar atrapada en un pensamiento.'],
+ ['Entre el grano y la pantalla','si-preview-6.webp','Fotografías y letras digitales sobre un cielo desenfocado','SISISI','Mezclamos el grano de una grabación casera con letras nítidas y ventanas de video. Sobre el mismo cielo aparecen un rostro, un atardecer y un pensamiento. Las capas dejan ver varios recuerdos de Andrea a la vez.']
+]
+function identity(el,n,copy){
+ el.innerHTML=`<div class="auIntro"><div><span class="meta">${n} / Identidad visual y música</span><h2>auren</h2></div><p>${copy}</p></div>
+ <section class="auBook" aria-label="Identidad visual de auren">
+ <div class="auTop"><strong>Identidad visual</strong><span id="auCount"></span><button aria-label="Ficha anterior">‹</button><button aria-label="Ficha siguiente">›</button></div>
+ <div class="auSpread"><div class="auImages"><a id="auZoom" target="_blank" rel="noopener" title="Ampliar imagen en otra pestaña"><img id="auImage" alt=""><span aria-hidden="true">↗</span></a>
+ <div id="auThumbs" role="group" aria-label="Elegir ficha"></div></div>
+ <div class="auText" aria-live="polite" aria-atomic="true"><small></small><h3></h3><p></p><a id="auSong"></a></div></div>
+ </section><div class="auLinks"><strong>Por canción</strong><div class="actions">${links}<a href="https://www.aurentheband.com/" target="_blank" rel="noopener">Sitio de auren ↗</a></div></div>`
+ const q=s=>el.querySelector(s)
+ let at=0
+ const buttons=visualStory.map(([title,file],i)=>{
+  const b=document.createElement('button')
+  b.type='button';b.title=title;b.setAttribute('aria-label',title)
+  b.innerHTML='<img loading="lazy" alt="" src="'+file+'">'
+  b.onclick=()=>display(i)
+  q('#auThumbs').append(b)
+  return b
+ })
+ function display(i){
+  at=(i+buttons.length)%buttons.length
+  const [title,file,alt,song,body]=visualStory[at]
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===at))
+  q('#auCount').textContent='0'+(at+1)+' / 06'
+  q('#auImage').src=file;q('#auImage').alt=alt;q('#auZoom').href=file
+  q('#auZoom').setAttribute('aria-label','Ampliar imagen en otra pestaña · '+title)
+  q('.auText small').textContent='auren · '+song
+  q('.auText h3').textContent=title;q('.auText p').textContent=body
+  q('#auSong').href='#'+song.toLowerCase();q('#auSong').textContent='Ver galería de '+song+' ›'
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)q('#auImage').animate([{opacity:.55},{opacity:1}],{duration:230})
+ }
+ q('.auTop button').onclick=()=>display(at-1)
+ q('.auTop button:last-child').onclick=()=>display(at+1)
+ q('#auThumbs').onkeydown=e=>{
+  if(!['ArrowLeft','ArrowRight'].includes(e.key))return
+  e.preventDefault();display(at+(e.key==='ArrowLeft'?-1:1));buttons[at].focus()
+ }
+ let start
+ q('#auZoom').ontouchstart=e=>{start=e.touches.length===1?e.touches[0]:null}
+ q('#auZoom').ontouchend=e=>{
+  if(!start)return
+  const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY
+  if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){e.preventDefault();display(at+(dx<0?1:-1))}
+ }
+ display(0)
+}
+
 entries.forEach(([key,name,type,images,copy],i)=>{
  names[key]=name
  let n='0'+(i+1)
  $('.tiles').insertAdjacentHTML('beforeend','<a class="row" href="#'+key+'"><span class="num">'+n+'</span><img alt="" src="'+images[0]+'"><strong>'+name+'</strong></a>')
- const action=key==='auren'?links+'<a href="https://www.aurentheband.com/" target="_blank" rel="noopener">Web ↗</a>': '<button>Ver '+(i<3?'reel y fotos':i===3?'empaques':'carrusel')+' ↗</button>'
+ const action='<button>Ver '+(i<3?'reel y fotos':i===3?'empaques':'carrusel')+' ↗</button>'
  const el=document.createElement('article')
  el.id=key
+ if(key==="auren"){identity(el,n,copy);$("#trabajos").append(el);return}
  el.innerHTML='<div><span class="meta">'+n+' / '+type+'</span><h2>'+name+'</h2><p>'+copy.replace('|','</p><p>')+'</p><div class="actions">'+action+'</div><a class="back" href="#trabajos">↑ Proyectos</a></div><button class="cover" aria-label="Abrir '+name+'">'+images.map(img=>'<img loading="lazy" alt="" src="'+img+'">').join('')+'<b>Ver ↗</b></button>'
- el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(key==='auren')location.hash='andrea';else openList(key)})
+ el.querySelectorAll('button').forEach(b=>b.onclick=()=>{openList(key)})
  $('#trabajos').append(el)
 })
 const d=$('dialog'),strip=$('#shelves'),stage=$('.stage'),filter=$('#filter')
 const groups=['andrea','sisisi','espiral','chinampa','towate','archivo','lago']
 const durations={andrea:'0:27',reel:'0:17',letra:'0:27',sisisi:'0:18',social:'0:56',espiral:'0:39',chinampa:'0:14',towate:'0:14'}
 const library=groups.flatMap(key=>lists[key].map(([id,img,title])=>({key,id,img,title})))
-const groupName=k=>Object.hasOwn(songs,k)?'Auren · '+names[k]:names[k]
+const groupName=k=>Object.hasOwn(songs,k)?'auren · '+names[k]:names[k]
 let current,mode,queue,pos,memory={},muted=false,volume=1
 const modes=Array.from(document.querySelectorAll('.mode button'))
 const belongs=(x,k)=>k==='mix'||k===x.key
@@ -337,7 +415,7 @@ function browse(i){
  stop();player.hidden=true;catalog.hidden=false;strip.replaceChildren()
  const shelves=new Map()
  queue.forEach(({key},n)=>{
-  const name=filter.value!=='mix'||current!=='mix'?groupName(key):mode==='video'?(songs[key]?'Auren · Videos musicales':'Marcas · Redes sociales'):groupName(key)
+  const name=filter.value!=='mix'||current!=='mix'?groupName(key):mode==='video'?(songs[key]?'auren · Videos musicales':'Marcas · Redes sociales'):groupName(key)
   if(!shelves.has(name))shelves.set(name,[])
   shelves.get(name).push(n)
  })
@@ -517,7 +595,7 @@ function route(){
  if(song)openList(key)
  else{
   if(d.open)d.close()
-  if(n>=0 && matchMedia('(max-width:660px)').matches)$('#'+key).scrollIntoView({block:'nearest'})
+  if(n>=0 && matchMedia('(max-width:660px)').matches)$('#'+key).scrollIntoView({block:key==='auren'?'start':'nearest'})
   else window.scrollTo(0,0)
  }
 }
