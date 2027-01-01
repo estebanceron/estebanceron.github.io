@@ -109,7 +109,37 @@ dialog .bar{padding:6px 9px}.deckTop{display:flex;align-items:center;gap:10px;fl
 @media(max-width:840px){.player{grid-template-columns:minmax(0,1fr) 220px}time{padding:2px 4px}time svg{width:96px}.strip img{width:52px;height:42px}nav a{gap:5px}}
 @media(max-width:740px){.micro{display:none}time{margin:0;gap:4px;padding:3px 6px}time svg{height:21px;width:92px}time small{font-size:9px}.player{display:block}.queue{height:clamp(115px,22dvh,205px);margin-top:7px}.stage>*,.stage img{height:40dvh}dialog{padding:6px}.deckTop{gap:6px}.mode button{font-size:13px;padding:9px 10px}#filter{max-width:46%;padding:6px 2px}#tabs{order:3}.strip img{width:62px;height:38px}.strip button{padding:4px}dialog p:not(:empty){font-size:12px}.bar{gap:4px}.bar button{padding:7px 9px}#caption{font-size:12px}.strip small{font-size:10px}}
 @media(max-width:390px){.transport button{padding:6px 8px;font-size:11px}time svg{width:78px}header .logo{font-size:21px}}
+</style><style>
+dialog{background:linear-gradient(#263956,#0a1221 240px);color:white;box-shadow:inset 0 0 0 2px #b7c7dd,0 24px 80px #02081299;scrollbar-color:#637b9b #101c32}
+dialog p:not(:empty){color:#e6f3ff;background:#142037}
+dialog .player{display:block}
+#catalog{padding:0 9px 14px}
+#feature{position:relative;overflow:hidden;isolation:isolate;border-radius:9px;background:#060c16;height:clamp(235px,38dvh,410px);box-shadow:0 0 0 1px #576983}
+#feature img,#feature video,#feature:after{position:absolute;right:0;top:0;width:77%;height:100%;object-fit:cover;z-index:-2}
+#feature:after{content:'';width:100%;background:linear-gradient(90deg,#070d19 23%,#070d199c 46%,transparent 81%),linear-gradient(transparent 55%,#02091788);z-index:-1}
+#feature>div{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;height:100%;padding:4%;gap:12px}
+#feature h2{color:white;font:bold clamp(26px,3.5vw,49px)/1.02 Arial;letter-spacing:-.045em;max-width:58%;margin:0;text-shadow:0 2px 8px #0008;text-transform:none}
+#feature small{color:#a4dfff;font:bold 12px Tahoma,Arial;letter-spacing:.07em;text-transform:uppercase}
+#launch,#browse,.arrows button{background:linear-gradient(#fff,#dcecff 49%,#a7c3e1 51%,#effaff);color:#10223e;font:bold 14px Arial;padding:9px 18px;border:1px solid #fff;border-radius:20px;cursor:pointer;box-shadow:0 2px 4px #0005}
+#browse{margin-bottom:8px}
+.shelfHead{display:flex;align-items:center;gap:10px;margin:19px 0 5px;font:bold 18px Arial;letter-spacing:-.03em}
+.shelfHead small{font:12px Verdana;color:#9db2cb}
+.arrows{margin-left:auto;display:flex;gap:6px}
+.arrows button{padding:0;width:34px;height:29px;font:700 23px/23px Arial}
+.arrows button:disabled{opacity:.4;cursor:default}
+.rail{display:flex;gap:12px;overflow:auto;scroll-snap-type:x mandatory;padding:6px 3px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail .piece{position:relative;flex:0 0 23%;scroll-snap-align:start;min-width:0;text-align:left;background:none;border:0;padding:0;cursor:pointer;color:#fff;font:bold 14px/1.24 Arial;align-self:start;text-shadow:none}
+.piece img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;margin-bottom:8px;transition:transform .18s}
+.piece[aria-current] img,.piece:focus-visible img,.piece:hover img{outline:2px solid #80dfff;outline-offset:1px}
+.piece[aria-current]{color:#95dbff}
+.piece i{position:absolute;top:7px;right:7px;background:#050a15dd;color:white;border-radius:4px;font:11px Verdana;padding:4px 6px}
+.piece small{display:block;color:#b1c7e1;margin-top:4px;font:12px Arial}
+.player .playOptions{color:white;background:#152239}
+@media(max-width:740px){#catalog{padding:0 3px 12px}.rail .piece{flex-basis:44%;font-size:13px}#feature img,#feature video{width:100%}#feature:after{background:linear-gradient(transparent 10%,#050a14ed 94%)}#feature>div{justify-content:flex-end;gap:8px}#feature h2{max-width:100%;font-size:25px}#feature small{font-size:10px}.shelfHead{font-size:16px}.arrows button{width:34px;height:32px}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.piece:hover img{transform:translateY(-3px)}}
 </style>
+
 <header id="inicio"><a class="logo" href="#inicio">esteban<b>cerón</b></a><span class="micro">EC / VOL. 02</span></header>
 <nav><a href="#inicio"><img alt="" src="home.svg">Inicio</a><a href="#trabajos"><img alt="" src="work.svg">Proyectos</a><a href="#perfil"><img alt="" src="me.svg">Sobre mí</a><a href="#contacto"><img alt="" src="mail.svg">Contacto</a><time aria-label="Hora en Aguascalientes"></time></nav>
 <main><div id="landing"><section class="hero"><svg viewBox="0 0 1000 270" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#fff" opacity=".21"/></pattern></defs><rect width="100%" height="100%" fill="url(#dots)"/><g stroke="white" stroke-opacity=".2" fill="none"><path d="M-10 235 Q 470 380 675 130 T 1100 45"/><path d="M-10 238 Q 470 374 675 136 T 1100 52"/><path d="M-10 241 Q 470 368 675 142 T 1100 59"/><path d="M-10 244 Q 470 362 675 148 T 1100 66"/><path d="M-10 247 Q 470 356 675 154 T 1100 73"/><path d="M-10 250 Q 470 350 675 160 T 1100 80"/><path d="M-10 253 Q 470 344 675 166 T 1100 87"/><path d="M-10 256 Q 470 338 675 172 T 1100 94"/><path d="M-10 259 Q 470 332 675 178 T 1100 101"/><path d="M-10 262 Q 470 326 675 184 T 1100 108"/><path d="M-10 265 Q 470 320 675 190 T 1100 115"/><path d="M-10 268 Q 470 314 675 196 T 1100 122"/><path d="M-10 271 Q 470 308 675 202 T 1100 129"/><path d="M-10 274 Q 470 302 675 208 T 1100 136"/><path d="M-10 277 Q 470 296 675 214 T 1100 143"/><path d="M-10 280 Q 470 290 675 220 T 1100 150"/><path d="M-10 283 Q 470 284 675 226 T 1100 157"/><path d="M-10 286 Q 470 278 675 232 T 1100 164"/><path d="M-10 289 Q 470 272 675 238 T 1100 171"/><path d="M-10 292 Q 470 266 675 244 T 1100 178"/><path d="M-10 295 Q 470 260 675 250 T 1100 185"/><path d="M-10 298 Q 470 254 675 256 T 1100 192"/></g></svg>
@@ -132,7 +162,7 @@ dialog .bar{padding:6px 9px}.deckTop{display:flex;align-items:center;gap:10px;fl
 <footer><span>Esteban Cerón Vega · 2026</span><a href="#trabajos">Proyectos ›</a><a href="#contacto">Contacto ›</a></footer>
 <dialog aria-labelledby="title"><div class="bar"><strong id="title"></strong><button id="close">Cerrar ×</button></div>
 <div class="deckTop"><div class="mode"><button data-mode="video">▶ Videos</button><button data-mode="design">▦ Diseños</button></div><div id="tabs"></div><select id="filter" aria-label="Filtrar por proyecto"></select></div><p></p>
-<div class="player"><section><div class="stage"></div><div class="bar"><button id="prev" aria-label="Anterior">◀◀</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Siguiente">▶▶</button></div><label class="playOptions"><input id="auto" type="checkbox" checked>Reproducir el siguiente video</label></section><div class="queue"><div class="strip"></div></div></div></dialog>
+<div id="catalog"><div id="feature"><img id="poster" alt=""><div><small id="heroGroup"></small><h2 id="heroName"></h2><button id="launch"></button></div></div><div id="shelves"></div></div><div class="player" hidden><section><button id="browse">‹ Volver a la galería</button><div class="stage"></div><div class="bar"><button id="prev" aria-label="Anterior">◀◀</button><span id="caption" aria-live="polite"></span><button id="next" aria-label="Siguiente">▶▶</button></div><label class="playOptions"><input id="auto" type="checkbox" checked>Reproducir el siguiente video</label></section></div></dialog>
 <script>
 const $=s=>document.querySelector(s)
 const songs={
@@ -218,7 +248,7 @@ entries.forEach(([key,name,type,images,copy],i)=>{
  el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(key==='auren')location.hash='andrea';else openList(key)})
  $('#trabajos').append(el)
 })
-const d=$('dialog'),strip=$('.strip'),stage=$('.stage'),filter=$('#filter')
+const d=$('dialog'),strip=$('#shelves'),stage=$('.stage'),filter=$('#filter')
 const groups=['andrea','sisisi','espiral','chinampa','towate','archivo','lago']
 const durations={andrea:'0:27',reel:'0:17',letra:'0:27',sisisi:'0:18',social:'0:56',espiral:'0:39',chinampa:'0:14',towate:'0:14'}
 const library=groups.flatMap(key=>lists[key].map(([id,img,title])=>({key,id,img,title})))
@@ -226,6 +256,66 @@ const groupName=k=>Object.hasOwn(songs,k)?'Auren · '+names[k]:names[k]
 let current,mode,queue,pos,memory={},muted=false,volume=1
 const modes=Array.from(document.querySelectorAll('.mode button'))
 const belongs=(x,k)=>k==='mix'||k===x.key
+const catalog=$('#catalog'),player=$('.player'),feature=$('#feature')
+let timer
+function clearPreview(){
+ clearTimeout(timer)
+ const v=feature.querySelector('video')
+ if(v){v.pause();v.removeAttribute('src');v.load();v.remove()}
+}
+function preview(i){
+ clearPreview()
+ pos=i
+ memory[current+mode+filter.value]=i
+ const {key,img,id,title}=queue[i]
+ $('#poster').src=img
+ $('#heroName').textContent=title
+ $('#heroGroup').textContent=groupName(key)+(id?'  •  '+durations[id]:'')
+ $('#launch').textContent=id?'▶  Reproducir':'＋  Ver diseño'
+ strip.querySelector('[aria-current]')?.removeAttribute('aria-current')
+ strip.querySelector('[data-index="'+i+'"]').setAttribute('aria-current','true')
+ if(!id||matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData)return
+ timer=setTimeout(()=>{
+  const v=document.createElement('video')
+  v.muted=true;v.playsInline=true;v.poster=img;v.src=id+'.mp4'
+  v.ontimeupdate=()=>{if(v.currentTime>=7)v.pause()}
+  feature.append(v);v.play().catch(()=>v.remove())
+ },420)
+}
+function browse(i){
+ stop();player.hidden=true;catalog.hidden=false;strip.replaceChildren()
+ const shelves=new Map()
+ queue.forEach(({key},n)=>{
+  const name=filter.value!=='mix'||current!=='mix'?groupName(key):mode==='video'?(songs[key]?'Auren · Videos musicales':'Marcas · Redes sociales'):groupName(key)
+  if(!shelves.has(name))shelves.set(name,[])
+  shelves.get(name).push(n)
+ })
+ for(const [name,indices] of shelves){
+  const box=document.createElement('div')
+  box.innerHTML='<div class="shelfHead">'+name+' <small>'+indices.length+'</small><div class="arrows"><button aria-label="Anterior en '+name+'">‹</button><button aria-label="Siguiente en '+name+'">›</button></div></div><div class="rail"></div>'
+  strip.append(box)
+  const rail=box.lastElementChild
+  for(const n of indices){
+   const {img,title,id,key}=queue[n],b=document.createElement('button')
+   b.className='piece';b.dataset.index=n
+   b.innerHTML='<img loading="lazy" alt="" src="'+img+'">'+(id?'<i>▶ '+durations[id]+'</i>':'')+title+(id?'<small>'+groupName(key)+'</small>':'')
+   b.onpointerenter=e=>{if(e.pointerType==='mouse'&&pos!==n)preview(n)}
+   b.onfocus=()=>{if(pos!==n)preview(n)}
+   b.onclick=()=>show(n)
+   rail.append(b)
+  }
+  const [left,right]=box.querySelectorAll('.arrows button')
+  const update=()=>{left.parentElement.hidden=rail.scrollWidth<=rail.clientWidth+1;left.disabled=rail.scrollLeft<2;right.disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2}
+  rail.onscroll=update
+  for(const b of [left,right])b.onclick=()=>rail.scrollBy({left:(b===left?-1:1)*rail.clientWidth*.84,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+  update()
+ }
+ preview(i);d.scrollTop=0
+}
+$('#launch').onclick=()=>show(pos)
+$('#browse').onclick=()=>{browse(pos);$('#launch').focus({preventScroll:true})}
+window.addEventListener('resize',()=>{if(d.open&&!catalog.hidden)strip.querySelectorAll('.rail').forEach(r=>r.onscroll())})
+
 function openList(key,kind){
  const nested=Object.hasOwn(songs,key)
  if(!d.open)memory={}
@@ -255,10 +345,8 @@ function setMode(kind){
  for(const opt of filter.options)opt.hidden=!items.some(x=>belongs(x,opt.value))
  if(filter.selectedOptions[0]?.hidden)filter.value='mix'
  queue=items.filter(x=>belongs(x,filter.value))
- strip.innerHTML=queue.map(({key,img,title,id},i)=>'<button><img loading="lazy" src="'+img+'" alt=""><span><small>'+groupName(key)+(id?' · '+durations[id]:'')+'</small>'+title+'</span></button>').join('')
- Array.from(strip.children).forEach((b,i)=>b.onclick=()=>show(i))
  $('#prev').hidden=$('#next').hidden=queue.length<2
- show(memory[current+mode+filter.value]||0)
+ browse(memory[current+mode+filter.value]||0)
 }
 function stop(){
  const v=stage.querySelector('video')
@@ -266,6 +354,7 @@ function stop(){
  stage.replaceChildren()
 }
 function show(n){
+ clearPreview();catalog.hidden=true;player.hidden=false;d.scrollTop=0
  pos=(n+queue.length)%queue.length
  memory[current+mode+filter.value]=pos
  const {id,img,title}=queue[pos]
@@ -284,10 +373,7 @@ function show(n){
   const following=new Image();following.src=queue[(pos+1)%queue.length].img
  }
  $('#caption').textContent=(pos+1)+' / '+queue.length+' · '+title
- strip.querySelector('[aria-current]')?.removeAttribute('aria-current')
- const active=strip.children[pos]
- active.setAttribute('aria-current','true')
- strip.scrollTo({top:active.offsetTop-(strip.clientHeight-active.offsetHeight)/2,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+
 }
 modes.forEach(b=>b.onclick=()=>{if(b.dataset.mode!==mode)setMode(b.dataset.mode)})
 filter.onchange=()=>setMode(mode)
@@ -298,7 +384,7 @@ $('#designs').onclick=()=>openList('mix','design')
 $('#close').onclick=()=>d.close()
 d.onkeydown=e=>{
  if(['VIDEO','SELECT'].includes(e.target.tagName))return
- if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(pos+(e.key==='ArrowRight'?1:-1))}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();if(!catalog.hidden){const i=(pos+queue.length+(e.key==='ArrowRight'?1:-1))%queue.length;strip.querySelector('[data-index="'+i+'"]').focus();return}show(pos+(e.key==='ArrowRight'?1:-1))}
 }
 let startTouch
 stage.ontouchstart=e=>{startTouch=e.touches.length===1?e.touches[0]:null}
@@ -307,7 +393,7 @@ stage.ontouchend=e=>{
  const dx=e.changedTouches[0].clientX-startTouch.clientX,dy=e.changedTouches[0].clientY-startTouch.clientY
  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){e.preventDefault();show(pos+(dx<0?1:-1))}
 }
-d.onclose=()=>{stop();d.dataset.song='';if(Object.hasOwn(songs,location.hash.slice(1)))history.replaceState(null,'','#auren')}
+d.onclose=()=>{clearPreview();stop();d.dataset.song='';if(Object.hasOwn(songs,location.hash.slice(1)))history.replaceState(null,'','#auren')}
 let selected=0
 function select(n){
  selected=(n+entries.length)%entries.length
